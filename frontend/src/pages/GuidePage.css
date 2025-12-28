@@ -1,0 +1,231 @@
+/* Page Wrapper */
+.guide-wrapper {
+  padding-top: 8rem; /* Space for Navbar */
+  padding-bottom: 6rem;
+  background-color: var(--bg-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Header */
+.guide-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 5rem;
+  padding: 0 1.5rem;
+}
+
+.guide-badge {
+  background: #EFF6FF;
+  color: var(--primary);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.guide-header h1 {
+  font-size: 3.5rem;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.guide-header p {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+}
+
+/* --- Roadmap Layout --- */
+.roadmap-container {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* The Central Vertical Line */
+.roadmap-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: linear-gradient(180deg, var(--primary) 0%, rgba(37,99,235,0.1) 100%);
+  transform: translateX(-50%);
+  border-radius: 4px;
+  z-index: 0;
+}
+
+/* Roadmap Item (Container for card + dot) */
+.roadmap-item {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 4rem;
+  padding-right: 50%; /* Pushes content to left by default */
+  position: relative;
+  width: 100%;
+}
+
+/* Alternate Sides */
+.roadmap-item.left {
+  text-align: right;
+  padding-right: 50%;
+}
+
+.roadmap-item.right {
+  flex-direction: row-reverse; /* Flip specifically for right side */
+  text-align: left;
+  padding-left: 50%;
+  padding-right: 0;
+}
+
+/* The Content Card */
+.roadmap-content {
+  width: 90%;
+  max-width: 400px;
+  padding: 2rem;
+  background: white;
+  border-radius: 20px;
+  position: relative;
+  margin: 0 2rem; /* Space from center line */
+  transition: transform 0.3s ease;
+  z-index: 10;
+}
+
+.roadmap-content:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+}
+
+/* Step Number Background */
+.step-number {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 4rem;
+  font-weight: 900;
+  color: #F1F5F9;
+  z-index: 0;
+  line-height: 1;
+}
+
+.roadmap-item.left .step-number {
+  left: 1.5rem;
+  right: auto;
+}
+
+/* Icon Box */
+.icon-box {
+  width: 60px;
+  height: 60px;
+  background: #EFF6FF;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 1;
+  border: 1px solid rgba(37,99,235,0.1);
+}
+
+.roadmap-item.left .icon-box {
+  margin-left: auto; /* Align icon right for left items */
+}
+
+/* Typography */
+.roadmap-content h3 {
+  font-size: 1.5rem;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.roadmap-content p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+}
+
+/* The Dot on the Center Line */
+.roadmap-dot {
+  position: absolute;
+  top: 2rem; /* Align with top of card */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 24px;
+  background: white;
+  border: 4px solid var(--primary);
+  border-radius: 50%;
+  z-index: 5;
+  box-shadow: 0 0 0 5px rgba(37,99,235,0.2);
+}
+
+.dot-inner {
+  width: 100%;
+  height: 100%;
+  background: white;
+  border-radius: 50%;
+}
+
+/* CTA at bottom */
+.guide-cta {
+  text-align: center;
+  margin-top: 4rem;
+}
+.guide-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+  .guide-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .roadmap-line {
+    left: 20px; /* Move line to far left */
+  }
+
+  /* Reset Left/Right Alignments to all be Left */
+  .roadmap-item, 
+  .roadmap-item.left, 
+  .roadmap-item.right {
+    flex-direction: row; /* Normal flow */
+    padding: 0 0 3rem 0; /* Remove side padding */
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .roadmap-content {
+    margin-left: 50px; /* Space for the line on the left */
+    margin-right: 1rem;
+    width: 100%;
+    max-width: none;
+  }
+
+  .roadmap-dot {
+    left: 20px; /* Align dot with new line position */
+  }
+
+  .roadmap-item.left .icon-box {
+    margin-left: 0; /* Reset icon alignment */
+  }
+  
+  .step-number, .roadmap-item.left .step-number {
+    right: 1.5rem;
+    left: auto;
+  }
+}

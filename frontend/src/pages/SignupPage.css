@@ -1,0 +1,145 @@
+/* frontend/src/pages/SignupPage.css */
+
+/* Centering Container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh; /* Takes up most of the screen */
+  padding: 2rem;
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+}
+
+/* The Card */
+.auth-box {
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  animation: slideUp 0.5s ease-out; /* Entry animation */
+}
+
+/* Entry Animation Keyframes */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-box h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+  color: #111827;
+}
+
+.auth-box p {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+/* Inputs */
+.auth-form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.2s;
+  background-color: #f9fafb;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background-color: white;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+/* Role Selection (Radio Buttons) */
+.role-selection {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.role-selection label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.role-selection label:hover {
+  background-color: #f9fafb;
+  border-color: #d1d5db;
+}
+
+/* Style specifically for when a radio is checked? 
+   React handles the logic, but CSS can target the :has() pseudo-class in modern browsers 
+   or rely on the fact the input is inside. Simple hover is usually enough for MVP.
+*/
+
+.role-selection input[type="radio"] {
+  accent-color: #3b82f6;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+/* Wallet Section */
+.wallet-section {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+.wallet-section p {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+/* Centering the ConnectKit button container */
+.wallet-section.centered {
+  display: flex;
+  justify-content: center;
+}
+
+/* Switch Auth Link (Login <-> Signup) */
+.switch-auth {
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+.switch-auth a {
+  color: #3b82f6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.switch-auth a:hover {
+  text-decoration: underline;
+}

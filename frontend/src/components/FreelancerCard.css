@@ -1,0 +1,72 @@
+.freelancer-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+}
+.freelancer-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+.card-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 1rem auto;
+  border: 2px solid #e2e8f0;
+}
+.card-name {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #111827;
+}
+.card-address {
+  font-family: 'Roboto Mono', monospace;
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+.card-bio {
+  font-size: 0.9rem;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  min-height: 40px; /* Placeholder height */
+}
+.card-skills {
+  margin-bottom: 1.5rem;
+  min-height: 24px;
+}
+.skill-tag, .skill-tag-none {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  margin: 0.25rem;
+}
+.skill-tag {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+.skill-tag-none {
+  background-color: #f1f5f9;
+  color: #6b7280;
+}
+.card-button {
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.card-button:hover {
+  background-color: #2563eb;
+}

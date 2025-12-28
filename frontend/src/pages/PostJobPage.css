@@ -1,0 +1,67 @@
+/* frontend/src/pages/PostJobPage.css */
+.post-job-container {
+  max-width: 650px;
+  margin: 3rem auto;
+  padding: 2.5rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+.post-job-container h3 {
+  margin-top: 0;
+  font-size: 1.75rem;
+  text-align: center;
+  color: #1a202c;
+}
+.post-job-container p {
+  text-align: center;
+  color: #6b7280;
+  margin-top: -1rem;
+  margin-bottom: 2rem;
+}
+.post-job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.post-job-form label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4b5563;
+  margin-bottom: -0.5rem;
+}
+.post-job-form input,
+.post-job-form textarea,
+.post-job-form select {
+  padding: 0.8rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: white;
+}
+.post-job-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+.post-job-button {
+  background-color: #10b981;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.2s;
+}
+.post-job-button:hover {
+  background-color: #059669;
+}
+.form-error {
+  color: #ef4444;
+  text-align: center;
+  font-weight: 600;
+}

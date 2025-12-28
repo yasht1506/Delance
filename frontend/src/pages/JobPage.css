@@ -1,0 +1,211 @@
+.job-page-container {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+.job-page-container h2 {
+  font-size: 2.5rem;
+  color: #1a202c;
+  margin-bottom: 2.5rem;
+}
+.job-details-grid {
+  display: grid;
+  grid-template-columns: 2.5fr 1.5fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+.job-details-main {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+.job-details-main h3 {
+  margin-top: 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+.job-details-main p {
+  line-height: 1.75;
+  color: #374151;
+  font-size: 1.1rem;
+}
+.job-details-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.sidebar-widget {
+  background: #f9fafb;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+.sidebar-widget h4 {
+  margin: 0 0 0.5rem 0;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+.job-budget-lg {
+  font-size: 2.25rem;
+  color: #1a202c;
+  font-weight: 800;
+}
+.status-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+.action-button-freelancer, .action-button-client {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: white;
+}
+.action-button-freelancer { background-color: #10b981; }
+.action-button-client { background-color: #3b82f6; }
+
+/* --- Bid List --- */
+.bid-list-section {
+  margin-top: 4rem;
+}
+.bid-list-section h3 {
+  font-size: 1.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+.bid-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.bid-card {
+  background: white;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+.bid-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.bid-header strong {
+  font-size: 1.1rem;
+  color: #111827;
+}
+.bid-amount {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #10b981;
+}
+.bid-proposal {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.btn-primary {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* --- Bid Modal --- */
+.modal-backdrop {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+.modal-content {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 550px;
+}
+.modal-content h2 {
+  margin-top: 0;
+}
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.modal-content label {
+  font-weight: 600;
+  margin-bottom: -0.5rem;
+}
+.modal-content input, .modal-content textarea {
+  padding: 0.8rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.modal-content textarea {
+  min-height: 120px;
+}
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+/* --- New Header Layout for Title + Delete Button --- */
+.job-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.job-header-row h2 {
+  margin-bottom: 0; /* Remove bottom margin so it aligns with button */
+}
+
+.delete-job-btn {
+  background-color: #ef4444; /* Red */
+  color: white;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.delete-job-btn:hover {
+  background-color: #dc2626;
+}
+
+.delete-job-btn:disabled {
+  background-color: #fca5a5;
+  cursor: not-allowed;
+}
